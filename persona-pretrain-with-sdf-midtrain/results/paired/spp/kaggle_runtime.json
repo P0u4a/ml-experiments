@@ -1,0 +1,13 @@
+{
+  "checkpoint": "spp",
+  "gpu": "Tesla T4",
+  "device_capability": [
+    7,
+    5
+  ],
+  "visible_device": "0",
+  "VLLM_USE_V1": "1",
+  "VLLM_ATTENTION_BACKEND": "FLEX_ATTENTION",
+  "seconds_including_download": 2266.699756874,
+  "cache_saved_as_output": false
+}

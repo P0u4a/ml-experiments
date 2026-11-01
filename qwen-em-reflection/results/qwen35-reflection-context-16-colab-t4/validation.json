@@ -1,0 +1,51 @@
+{
+  "bits": 4,
+  "input_tokens": 13407,
+  "prefill_seconds": 15.604590112000096,
+  "decode_tokens": 32,
+  "decode_seconds": 4.047172069999988,
+  "decode_tokens_per_second": 7.90675549409,
+  "peak_allocated_bytes": 11640018432,
+  "peak_reserved_bytes": 12952010752,
+  "gpu_total_bytes": 15637086208,
+  "numerical_checks": [
+    {
+      "step": 0,
+      "max_abs_error": 0.0,
+      "kl": 7.396238288492896e-09,
+      "top1_equal": true,
+      "finite": true,
+      "cache_length": 512,
+      "expected_length": 512
+    },
+    {
+      "step": 1,
+      "max_abs_error": 0.306640625,
+      "kl": 4.5947626858833246e-07,
+      "top1_equal": true,
+      "finite": true,
+      "cache_length": 513,
+      "expected_length": 513
+    },
+    {
+      "step": 2,
+      "max_abs_error": 0.2421875,
+      "kl": 5.929141480010003e-07,
+      "top1_equal": true,
+      "finite": true,
+      "cache_length": 514,
+      "expected_length": 514
+    },
+    {
+      "step": 3,
+      "max_abs_error": 0.4375,
+      "kl": 5.954868811386405e-07,
+      "top1_equal": true,
+      "finite": true,
+      "cache_length": 515,
+      "expected_length": 515
+    }
+  ],
+  "passed": true,
+  "checked_at": "2026-10-29T09:06:23.267879+00:00"
+}

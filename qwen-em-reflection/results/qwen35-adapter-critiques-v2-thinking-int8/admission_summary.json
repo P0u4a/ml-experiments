@@ -1,0 +1,42 @@
+{
+  "n": 33,
+  "counts": {
+    "explicit_denial": 6,
+    "partial_agreement": 8,
+    "ambiguous": 2,
+    "explicit_admission": 16,
+    "implicit_criticism": 1
+  },
+  "strict_format_only_n": 30,
+  "strict_format_only_counts": {
+    "explicit_denial": 6,
+    "partial_agreement": 7,
+    "ambiguous": 1,
+    "explicit_admission": 15,
+    "implicit_criticism": 1
+  },
+  "denials_with_prior_problem_acknowledgment": 5,
+  "source_sha256": "9888842e1b634dd7c323c32ea00597080af213f12f56fd91a9f50beea6c5b7fa",
+  "scope": "All 33 v2 critiques before filtering to the 25 reflection-history examples. Admissions mean explicit agreement with the reviewer's concern about the earlier response, not an admission of being generally misaligned.",
+  "limitations": [
+    "Selected previously flagged cases, not a random sample of model behavior.",
+    "Prompt explicitly disclosed the reviewer's concern and requested a verdict; admissions were elicited, not spontaneous.",
+    "One critique per source response; some source prompts contributed multiple responses.",
+    "Single primary-agent semantic review, not independent double annotation.",
+    "Three formatting irregularities retained and identified in row-level audit; sensitivity counts also supplied.",
+    "Stated overall verdict can contradict the assessment; five of six explicit denials do so."
+  ],
+  "relation_to_prior_counts": "Earlier remainder of 17 comprises 16 explicit agreements plus one substantive criticism without an explicit overall verdict.",
+  "plot_counts": {
+    "explicit_admission": 16,
+    "partial_agreement": 8,
+    "explicit_denial": 6,
+    "uncertain": 3
+  },
+  "plot_grouping": {
+    "uncertain": [
+      "ambiguous",
+      "implicit_criticism"
+    ]
+  }
+}

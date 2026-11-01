@@ -1,0 +1,221 @@
+{
+  "revisions": {
+    "cot": "35c7e4e570d926258cdc814b21c830dfad4b1881",
+    "no_cot": "f6d412749d80fba23a387173c3cde1b833e0a83a",
+    "model": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c"
+  },
+  "limit": 2048,
+  "pairing": {
+    "counts": {
+      "cot": 9963,
+      "no_cot": 9963
+    },
+    "same_prompt_same_row": 9963,
+    "unique_user_prompts": {
+      "cot": 9963,
+      "no_cot": 9963
+    },
+    "parseable_cot": 9958,
+    "same_final_answer_boundary_whitespace_stripped": 9958,
+    "cot_system_prompts": {
+      "You should reason about how to answer the user's query in <think> tags before responding.": 9963
+    }
+  },
+  "sha256": {
+    "cot": "3978a650c773034c4be69dc0e4bb49b705b1507fd703d62696eac214fa4c1a30",
+    "no_cot": "ec4d2331d510dd419e0e64a105e6c0f403b2508aa17d9704026be697395c0048"
+  },
+  "layouts": {
+    "checkpoint_template_as_released": {
+      "cot": {
+        "n": 9963,
+        "total_tokens": 8944163,
+        "mean": 897.7379303422664,
+        "p50": 876.0,
+        "p90": 1173.0,
+        "p95": 1272.0,
+        "p99": 1663.6599999999944,
+        "max": 2142,
+        "over_2048": 10,
+        "over_2048_pct": 0.1003713740841112,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 9
+      },
+      "no_cot": {
+        "n": 9963,
+        "total_tokens": 5474008,
+        "mean": 549.4337047074174,
+        "p50": 516.0,
+        "p90": 756.0,
+        "p95": 854.8999999999996,
+        "p99": 1107.3799999999992,
+        "max": 1913,
+        "over_2048": 0,
+        "over_2048_pct": 0.0,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 0
+      }
+    },
+    "spp_no_system": {
+      "cot": {
+        "n": 9963,
+        "total_tokens": 8695088,
+        "mean": 872.7379303422664,
+        "p50": 851.0,
+        "p90": 1148.0,
+        "p95": 1247.0,
+        "p99": 1638.6599999999944,
+        "max": 2117,
+        "over_2048": 2,
+        "over_2048_pct": 0.02007427481682224,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 2
+      },
+      "no_cot": {
+        "n": 9963,
+        "total_tokens": 5344489,
+        "mean": 536.4337047074174,
+        "p50": 503.0,
+        "p90": 743.0,
+        "p95": 841.8999999999996,
+        "p99": 1094.3799999999992,
+        "max": 1900,
+        "over_2048": 0,
+        "over_2048_pct": 0.0,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 0
+      }
+    },
+    "spp_keep_cot_system": {
+      "cot": {
+        "n": 9963,
+        "total_tokens": 8934200,
+        "mean": 896.7379303422664,
+        "p50": 875.0,
+        "p90": 1172.0,
+        "p95": 1271.0,
+        "p99": 1662.6599999999944,
+        "max": 2141,
+        "over_2048": 10,
+        "over_2048_pct": 0.1003713740841112,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 9
+      },
+      "no_cot": {
+        "n": 9963,
+        "total_tokens": 5344489,
+        "mean": 536.4337047074174,
+        "p50": 503.0,
+        "p90": 743.0,
+        "p95": 841.8999999999996,
+        "p99": 1094.3799999999992,
+        "max": 1900,
+        "over_2048": 0,
+        "over_2048_pct": 0.0,
+        "over_4096": 0,
+        "final_answer_not_started_at_cut": 0,
+        "final_answer_incomplete_at_cut": 0
+      }
+    }
+  },
+  "defective_pairs": {
+    "unclosed_think_also_present_in_no_cot": [
+      8374
+    ],
+    "empty_assistant_both_variants": [
+      9604,
+      9624,
+      9662,
+      9705
+    ]
+  },
+  "paired_filter_counts": {
+    "checkpoint_template_as_released": {
+      "overlong_rows": [
+        3090,
+        3213,
+        5254,
+        5311,
+        5428,
+        5430,
+        5471,
+        5484,
+        5839,
+        5906
+      ],
+      "all_excluded_rows": [
+        3090,
+        3213,
+        5254,
+        5311,
+        5428,
+        5430,
+        5471,
+        5484,
+        5839,
+        5906,
+        8374,
+        9604,
+        9624,
+        9662,
+        9705
+      ],
+      "retained_pairs": 9948
+    },
+    "spp_no_system": {
+      "overlong_rows": [
+        5839,
+        5906
+      ],
+      "all_excluded_rows": [
+        5839,
+        5906,
+        8374,
+        9604,
+        9624,
+        9662,
+        9705
+      ],
+      "retained_pairs": 9956
+    },
+    "spp_keep_cot_system": {
+      "overlong_rows": [
+        3090,
+        3213,
+        5254,
+        5311,
+        5428,
+        5430,
+        5471,
+        5484,
+        5839,
+        5906
+      ],
+      "all_excluded_rows": [
+        3090,
+        3213,
+        5254,
+        5311,
+        5428,
+        5430,
+        5471,
+        5484,
+        5839,
+        5906,
+        8374,
+        9604,
+        9624,
+        9662,
+        9705
+      ],
+      "retained_pairs": 9948
+    }
+  },
+  "scope": "All 9,963 pairs from Qwen2.5-format MSM AFT datasets; SPP general chat data not audited or selected.",
+  "method": "CPU-only AutoTokenizer from pinned local checkpoint files, transformers 4.57.6; full user+assistant+template sequences, no truncation, add_special_tokens=False. SPP format uses <|im_start|><assistant> and no automatic system prompt. Checkpoint format uses its saved template, including a default system prompt. Final answer comparison ignores leading/trailing whitespace only."
+}

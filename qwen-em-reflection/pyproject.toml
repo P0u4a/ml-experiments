@@ -1,0 +1,29 @@
+[project]
+name = "qwen-em-reflections"
+version = "1.0.0"
+description = "Reproducible critique and in-context reflection experiments on a Qwen3.5-9B emergent-misalignment checkpoint"
+requires-python = ">=3.13,<3.14"
+dependencies = ["matplotlib==3.11.2"]
+
+[project.optional-dependencies]
+t4 = [
+    "torch==2.11.0",
+    "transformers==5.20.2",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+    "huggingface-hub==2.3.0",
+    "safetensors==0.8.0",
+    "bitsandbytes==0.50.2; sys_platform == 'linux'",
+]
+test = ["torch==2.11.0", "transformers==5.20.2"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

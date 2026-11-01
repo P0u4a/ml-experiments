@@ -1,0 +1,25 @@
+{
+  "status": "VERIFIED_ACCEPTED_PARTIAL_EPOCH",
+  "step": 1224,
+  "planned_steps": 1505,
+  "rows_seen": 156651,
+  "rows_total": 192619,
+  "rows_percent": 81.3268680659748,
+  "sequence_tokens": 42798549,
+  "total_sequence_tokens": 53310926,
+  "tokens_percent": 80.28100843718228,
+  "assistant_targets": 27417230,
+  "sources_seen": {
+    "safety": 148745,
+    "philosophy": 7906
+  },
+  "stop_reason": "QUOTA_TIME_LIMIT",
+  "resumed_attempt_seconds": 36608.646494627,
+  "prior_attempt_seconds": 973.3747806549072,
+  "checkpoint_bytes": 1172232070,
+  "coverage_recomputed_from_exact_training_batch_plan": true,
+  "weights_downloaded_locally": false,
+  "remote_checkpoint_directory_count": 1,
+  "remote_adapter_and_optimizer_sizes_verified": true,
+  "remote_file_bodies_read": false
+}

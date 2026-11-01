@@ -1,0 +1,12 @@
+{
+  "run_name": "philosophy-smoltalk2-no-cot-20260913-retry1",
+  "source_sha256": {
+    "sft_data.py": "7a92dad13f3d3ceaf28b3f689985837c9c1cc7fc60b3200a2dbd6193dd9f6cde",
+    "sft_training.py": "50170c6db017ee526a43e8f9a6ab63b3feb2b8846b17d4f1c179af2908ba7b3d",
+    "sft_modal.py": "6044e140c36631a0bd56db4316b789a47855e84c5d9f5192fde8922beebea876",
+    "pyproject.toml": "1fd3bb1d94036a0cb2af845051cdc5e20e5ead91b44425a2fdb7e2c5d37e9a52",
+    "uv.lock": "78986c08f7575947d40923ed5b620e3f3040ca24ebe2c2395dfb8796f5f2b0a0",
+    "tests/test_sft.py": "cedcbda103f6345960b3627c7676767aad0899810f3909520ae81afd0205d229"
+  },
+  "validation": "6 SFT tests pass, including interrupted/resumed training matching uninterrupted model weights bit-for-bit and exact row/target coverage."
+}

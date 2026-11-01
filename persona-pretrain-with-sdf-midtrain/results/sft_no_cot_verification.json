@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED",
+  "model_repo": "P0u4a/t0-mt-3b-philosophy-sdf-sft-no-cot",
+  "model_revision": "3140af1a3b0e83418ff7d43d5e328048e04913e3",
+  "private": true,
+  "full_epoch": true,
+  "rows": 97390,
+  "supervised_targets": 34882600,
+  "optimizer_steps": 761,
+  "full_parameter_bf16": true,
+  "quantized": false,
+  "template_matches": true,
+  "verified_weight_sha256": {
+    "model-00001-of-00002.safetensors": "3a1c743ece010dd2ed8a46c0f69d7a399d5211af3af5461f4d5fc4b7999bd232",
+    "model-00002-of-00002.safetensors": "98a40c3e04ac7deac24d7bc75991ac5f4e472faba10322ce306d30c622abedff"
+  },
+  "remote_training_report_sha256": "adf5db124f52f4926fc54aa1437a6f791e233e5e5577224a324cf5aeb5f3d998"
+}

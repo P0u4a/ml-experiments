@@ -1,0 +1,11 @@
+{
+  "variant": "no_cot",
+  "dataset_id": "P0u4a/philosophy-smoltalk2-paired-sft",
+  "dataset_revision": "781b08eec481da093ec88572f74779fc3549a156",
+  "run_name": "philosophy-smoltalk2-no-cot-20260913-retry1",
+  "model_output_id": "P0u4a/t0-mt-3b-philosophy-sdf-sft-no-cot",
+  "gpu_budget_usd": 17.4,
+  "micro_batch_size": 4,
+  "gradient_accumulation_steps": 32,
+  "prior_experiment_estimated_cost_usd": 4.935515808519024
+}

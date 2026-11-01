@@ -1,0 +1,7 @@
+{
+  "original_kernel": "paliabad/flash-sdf-qa-qa-823ea8ef955d",
+  "plain_prompt_kernel": "paliabad/flash-sdf-qa-qa-0187658f7cce",
+  "prompt_file_sha256": "8fee3fff96c5087045b097ace8e2a464c12cbafc919a60aeaaec65f3e59a42c7",
+  "original_prompt_set_sha256": "6585a7aec62218c3c106ae6f78401126a5f4d59073a20bc6f1ac6360f1959710",
+  "verified_against_both_prior_transcripts": true
+}

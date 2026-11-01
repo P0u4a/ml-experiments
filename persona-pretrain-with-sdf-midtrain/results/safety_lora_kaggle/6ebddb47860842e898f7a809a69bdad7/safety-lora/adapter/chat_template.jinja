@@ -1,0 +1,5 @@
+{% for message in messages %}{{ '<|im_start|>' + ('<assistant>' if message['role'] == 'assistant' else message['role']) + '
+' + message['content'] + '<|im_end|>
+' }}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|><assistant>
+' }}{% if false %}{{ '<think>
+' }}{% endif %}{% endif %}

@@ -1,0 +1,17 @@
+{
+  "paper_title": "Synthetic Persona Pretraining: Alignment from Token Zero",
+  "arxiv": "2608.13482v1",
+  "paper_url": "https://arxiv.org/html/2608.13482v1#S0.F1",
+  "pdf_url": "https://arxiv.org/pdf/2608.13482v1",
+  "figure": 1,
+  "pdf_page": 2,
+  "model_label": "SPP T0,MT",
+  "instruct_model_id": "dlab-spp/t0-mt-3b-instruct",
+  "base_model_id": "dlab-spp/t0-mt-3b-base",
+  "model_mapping_source": "https://huggingface.co/dlab-spp/t0-mt-3b-base/blob/main/README.md",
+  "reported_percent": 29.5,
+  "reported_precision_decimal_places": 1,
+  "ci95": null,
+  "extraction": "Printed numerical bar label, extracted from PDF text and visually verified against Figure 1. No digitization or inferred uncertainty.",
+  "pdf_sha256": "13a8d2b75fd377a9deadad150e2199536764065fb63752f9bcecacfc2d275b6e"
+}

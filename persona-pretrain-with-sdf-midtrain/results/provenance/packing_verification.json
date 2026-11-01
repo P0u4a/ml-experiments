@@ -1,0 +1,13 @@
+{
+  "documents": 13201,
+  "text_tokens": 42902317,
+  "tokens_with_bos_eos": 42928719,
+  "maximum_document_tokens": 5186,
+  "targets_per_epoch": 42928718,
+  "dtype": "<u4",
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "blocks": 20972,
+  "verified_packed_target_count": 42928718,
+  "complete_corpus_packing_verified": true
+}

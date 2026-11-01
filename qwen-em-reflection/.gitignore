@@ -1,0 +1,13 @@
+.venv/
+.venv-release/
+__pycache__/
+*.py[cod]
+models/
+runs/
+build/
+dist/
+.DS_Store
+# The enclosing research repository ignores results globally. This project's
+# curated evidence is intentionally part of its standalone release.
+!results/
+!results/**

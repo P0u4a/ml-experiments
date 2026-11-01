@@ -1,0 +1,14 @@
+{
+  "documents": 13201,
+  "text_tokens": 42902317,
+  "tokens_with_bos_eos": 42928719,
+  "maximum_document_tokens": 5186,
+  "documents_over_context": 12524,
+  "context_length": 2048,
+  "packed_blocks": 20972,
+  "model_repo": "dlab-spp/t0-mt-3b-base",
+  "model_revision": "8fa2bf935619631864c76e86e172202d94729e09",
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "pad_token_id": 2
+}

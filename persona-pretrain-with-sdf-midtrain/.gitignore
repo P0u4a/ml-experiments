@@ -1,0 +1,18 @@
+vendor/
+artifacts/
+.venv/
+.kaggle-flash/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+# The parent workspace ignores results globally; these are reproduction evidence.
+!results/
+!results/**
+
+# Python source package, not a downloaded dataset.
+!persona_sdf/data/
+!persona_sdf/data/**

@@ -1,0 +1,8 @@
+# Actual final T4 run: torch 2.11.0+cu130 supplied by Colab.
+# Confirm torch/CUDA in the notebook before use; do not silently upgrade it.
+transformers==5.20.2
+peft==0.21.2
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface-hub==2.3.0
+safetensors==0.8.0

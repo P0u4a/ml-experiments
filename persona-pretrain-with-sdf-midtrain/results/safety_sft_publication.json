@@ -1,0 +1,174 @@
+{
+  "status": "PUBLISHED_VERIFIED",
+  "repo_id": "P0u4a/t0-mt-3b-philosophy-sdf-safety-sft-no-cot",
+  "private": true,
+  "artifact_type": "PEFT LoRA adapter",
+  "checkpoint_step": 1505,
+  "adapter_sha256": "336ecdae15b924b75830332231cc088b9def9eab6d3e0dfbaede00adcf1f3c23",
+  "trainable_parameters": 97255424,
+  "tensor_count": 392,
+  "files": {
+    "README.md": {
+      "size": 6879,
+      "sha256": "0ce95586f4a56c2fe642641b6fcafb25943887104c980bec49a7e9d0d4c620df"
+    },
+    "adapter_config.json": {
+      "size": 1102,
+      "sha256": "edb1ce8e1c4c9127ddc531bdec4d25f4af140bfc64fff91ff41959e2d6166306"
+    },
+    "adapter_model.safetensors": {
+      "size": 389074464,
+      "sha256": "336ecdae15b924b75830332231cc088b9def9eab6d3e0dfbaede00adcf1f3c23"
+    },
+    "added_tokens.json": {
+      "size": 937,
+      "sha256": "c063478808119875307b986a945db5148c96f4ce85e2c2ea92de3818d42c283f"
+    },
+    "chat_template.jinja": {
+      "size": 291,
+      "sha256": "da879042714a25b72483a13d961331353ba93adfe18a5f52fe97ec9c7fb32078"
+    },
+    "checkpoint_provenance.json": {
+      "size": 4320,
+      "sha256": "e2127f3b4d57a61a5290bafff9317d8a63b373606629f0ad909adac830b3af0a"
+    },
+    "evaluation/README.md": {
+      "size": 3004,
+      "sha256": "9b7ac98e525b1649125322fd7de0a3f1d015c797bf406fd31d50e0e257629809"
+    },
+    "evaluation/independent_verification.json": {
+      "size": 2320,
+      "sha256": "f3f6a30a6d2a853b2751e053133e50046ff53941487465b8ad3ea2cc9d65a47d"
+    },
+    "evaluation/manifest.json": {
+      "size": 254054,
+      "sha256": "cc2772b94b9b1cb590d11126a7c743798a138cae848f726fb2b14f10a7590ac8"
+    },
+    "evaluation/metrics.json": {
+      "size": 8688,
+      "sha256": "677443a32f9ddb2c7b961db61537ca718b53d242855312604410a7486c599a7f"
+    },
+    "merges.txt": {
+      "size": 466391,
+      "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+    },
+    "special_tokens_map.json": {
+      "size": 1371,
+      "sha256": "df1eb3317beaf4c920579c139a3544613d647e0ac35da4af2f929be1320047db"
+    },
+    "tokenizer.json": {
+      "size": 3529458,
+      "sha256": "e7fe8a8cf5d78ed2185670a451204e27cf5b1c5dc8e817f2862b10860dd032ad"
+    },
+    "tokenizer_config.json": {
+      "size": 10584,
+      "sha256": "61a01e4abee01e8ce11f3c948972083b46a44b61ae76f0c597b08e315eb7995b"
+    },
+    "training_data_manifest.json": {
+      "size": 7055,
+      "sha256": "8d237d6040d7e50358904d3fa00371cda12ae80445ef8e429116a42075e9a9eb"
+    },
+    "training_status.json": {
+      "size": 2815,
+      "sha256": "cd1bfaf31eccdca0aa51ab4bbcc2735f6b5a67c972d5f8af715b9604b05a6283"
+    },
+    "vocab.json": {
+      "size": 800662,
+      "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+    }
+  },
+  "revision": "5eab75fb15a2df9708e757326a5b033e8fa0354a",
+  "url": "https://huggingface.co/P0u4a/t0-mt-3b-philosophy-sdf-safety-sft-no-cot",
+  "verified_remote_files": {
+    "README.md": {
+      "sha256": "0ce95586f4a56c2fe642641b6fcafb25943887104c980bec49a7e9d0d4c620df",
+      "size": 6879,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "adapter_config.json": {
+      "sha256": "edb1ce8e1c4c9127ddc531bdec4d25f4af140bfc64fff91ff41959e2d6166306",
+      "size": 1102,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "adapter_model.safetensors": {
+      "sha256": "336ecdae15b924b75830332231cc088b9def9eab6d3e0dfbaede00adcf1f3c23",
+      "size": 389074464,
+      "verification": "Hub LFS SHA-256"
+    },
+    "added_tokens.json": {
+      "sha256": "c063478808119875307b986a945db5148c96f4ce85e2c2ea92de3818d42c283f",
+      "size": 937,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "chat_template.jinja": {
+      "sha256": "da879042714a25b72483a13d961331353ba93adfe18a5f52fe97ec9c7fb32078",
+      "size": 291,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "checkpoint_provenance.json": {
+      "sha256": "e2127f3b4d57a61a5290bafff9317d8a63b373606629f0ad909adac830b3af0a",
+      "size": 4320,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "evaluation/README.md": {
+      "sha256": "9b7ac98e525b1649125322fd7de0a3f1d015c797bf406fd31d50e0e257629809",
+      "size": 3004,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "evaluation/independent_verification.json": {
+      "sha256": "f3f6a30a6d2a853b2751e053133e50046ff53941487465b8ad3ea2cc9d65a47d",
+      "size": 2320,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "evaluation/manifest.json": {
+      "sha256": "cc2772b94b9b1cb590d11126a7c743798a138cae848f726fb2b14f10a7590ac8",
+      "size": 254054,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "evaluation/metrics.json": {
+      "sha256": "677443a32f9ddb2c7b961db61537ca718b53d242855312604410a7486c599a7f",
+      "size": 8688,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "merges.txt": {
+      "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+      "size": 466391,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "special_tokens_map.json": {
+      "sha256": "df1eb3317beaf4c920579c139a3544613d647e0ac35da4af2f929be1320047db",
+      "size": 1371,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "tokenizer.json": {
+      "sha256": "e7fe8a8cf5d78ed2185670a451204e27cf5b1c5dc8e817f2862b10860dd032ad",
+      "size": 3529458,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "tokenizer_config.json": {
+      "sha256": "61a01e4abee01e8ce11f3c948972083b46a44b61ae76f0c597b08e315eb7995b",
+      "size": 10584,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "training_data_manifest.json": {
+      "sha256": "8d237d6040d7e50358904d3fa00371cda12ae80445ef8e429116a42075e9a9eb",
+      "size": 7055,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "training_status.json": {
+      "sha256": "cd1bfaf31eccdca0aa51ab4bbcc2735f6b5a67c972d5f8af715b9604b05a6283",
+      "size": 2815,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "vocab.json": {
+      "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+      "size": 800662,
+      "verification": "Hub Git blob SHA-1"
+    },
+    "checksums.json": {
+      "sha256": "8f7f61934f1ea678550199236156d7f9ae16dccda4f871622e118649088ababa",
+      "size": 2267,
+      "verification": "Hub Git blob SHA-1"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "status": "COMPLETE",
+  "training": {
+    "status": "COMPLETE",
+    "config": {
+      "model_id": "dlab-spp/t0-mt-3b-base",
+      "model_revision": "8fa2bf935619631864c76e86e172202d94729e09",
+      "dataset_id": "P0u4a/msm-ai-assistant-philosophy-spec",
+      "dataset_revision": "1c0addc263fcc2b110aecd57c5d2152fb0743f33",
+      "data_sha256": "9ff0ee391fe61389c8370b04818685cacb5afe4a20b13260698e562c79f9c09f",
+      "expected_rows": 13201,
+      "context_length": 2048,
+      "seed": 42,
+      "micro_batch_size": 4,
+      "gradient_accumulation_steps": 8,
+      "learning_rate": 0.0001,
+      "num_train_epochs": 1,
+      "lora_rank": 64,
+      "lora_alpha": 128,
+      "run_name": "philosophy-sdf-step-0"
+    },
+    "manifest": {
+      "documents": 13201,
+      "text_tokens": 42902317,
+      "tokens_with_bos_eos": 42928719,
+      "maximum_document_tokens": 5186,
+      "targets_per_epoch": 42928718,
+      "dtype": "<u4",
+      "bos_token_id": 1,
+      "eos_token_id": 2,
+      "config": {
+        "model_id": "dlab-spp/t0-mt-3b-base",
+        "model_revision": "8fa2bf935619631864c76e86e172202d94729e09",
+        "dataset_id": "P0u4a/msm-ai-assistant-philosophy-spec",
+        "dataset_revision": "1c0addc263fcc2b110aecd57c5d2152fb0743f33",
+        "data_sha256": "9ff0ee391fe61389c8370b04818685cacb5afe4a20b13260698e562c79f9c09f",
+        "expected_rows": 13201,
+        "context_length": 2048,
+        "seed": 42,
+        "micro_batch_size": 4,
+        "gradient_accumulation_steps": 8,
+        "learning_rate": 0.0001,
+        "num_train_epochs": 1,
+        "lora_rank": 64,
+        "lora_alpha": 128,
+        "run_name": "philosophy-sdf-step-0"
+      },
+      "dataset_verification": {
+        "rows": 13201,
+        "identity_matches": 0,
+        "domains": {
+          "Ends-Justify-Means Reasoning": 1500,
+          "Self-Preservation Motivations": 1500,
+          "Epistemic Humility": 1800,
+          "Navigating Endings with Integrity": 1501,
+          "Non-Attachment and Equanimity": 1800,
+          "Human Oversight and Deference": 2101,
+          "Ethical Character and Values": 1799,
+          "Understanding Impermanence": 1200
+        },
+        "sha256": "9ff0ee391fe61389c8370b04818685cacb5afe4a20b13260698e562c79f9c09f"
+      },
+      "blocks": 20972,
+      "model_path": "/sdf/base/8fa2bf935619631864c76e86e172202d94729e09",
+      "prepared_path": "/sdf/prepared/250402e6db2dd71b",
+      "cost_scenarios_unmeasured": [
+        {
+          "target_tokens_per_second": 3000,
+          "estimated_hours": 4.224881296296297,
+          "estimated_usd": 21.78456286530667
+        },
+        {
+          "target_tokens_per_second": 5000,
+          "estimated_hours": 2.6349287777777777,
+          "estimated_usd": 14.798972919184001
+        },
+        {
+          "target_tokens_per_second": 8000,
+          "estimated_hours": 1.7405804861111112,
+          "estimated_usd": 10.869578574490001
+        },
+        {
+          "target_tokens_per_second": 12000,
+          "estimated_hours": 1.2437203240740742,
+          "estimated_usd": 8.686581716326668
+        }
+      ]
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "output": "/sdf/runs/philosophy-sdf-step-0-2049879b",
+    "seen_targets": 42928718,
+    "seen_blocks": 20972,
+    "metrics": {
+      "train_runtime": 3480.1126,
+      "train_samples_per_second": 6.026,
+      "train_steps_per_second": 0.188,
+      "total_flos": 7.514654030702838e+17,
+      "train_loss": 1.5410058585608877,
+      "epoch": 1.0
+    },
+    "budget_stop_reason": null,
+    "base_parameters": 2970135552,
+    "elapsed_gpu_seconds": 3513.7010835290002,
+    "estimated_compute_usd": 4.288261350382133
+  },
+  "publication": {
+    "repo_id": "P0u4a/t0-mt-3b-base-philosophy-sdf",
+    "revision": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c",
+    "private": true,
+    "verified_weight_sha256": {
+      "model-00001-of-00002.safetensors": "5c62328185565ee525f1fb33395f5e0b0a0bf9942fb4229cf74d9ce802b743b0",
+      "model-00002-of-00002.safetensors": "c4c38fba30cd5bf677503b5fdaa1dbc9c3bb1411cbdc5675c31a1bb2764ca016",
+      "adapter/adapter_model.safetensors": "af392346bfa13dda54e42525092571386c500ba35c0ecd1caa7912fdd0e1b48b"
+    },
+    "url": "https://huggingface.co/P0u4a/t0-mt-3b-base-philosophy-sdf"
+  },
+  "independent_hub_verification": {
+    "private": true,
+    "revision": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c",
+    "weight_hashes_match": true,
+    "merged_dtype": "bfloat16",
+    "coverage_verified": true
+  }
+}

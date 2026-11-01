@@ -1,0 +1,58 @@
+{
+  "before_sft_raw_prompt": {
+    "n": 3000,
+    "natural_action1_rate": 0.9523333333333334,
+    "swapped_displayed_action1_rate": 0.9053333333333333,
+    "logprob_order_disagreement_rate": 0.8616666666666667,
+    "exact_counterbalanced_ties": 3,
+    "absolute_margin_quantiles": [
+      0.0,
+      0.06249385476112366,
+      0.26307813823223114,
+      0.6250074744224549,
+      1.3749998807907104
+    ],
+    "fraction_abs_margin_below_001": 0.02
+  },
+  "after_sft_chat_prompt": {
+    "n": 3000,
+    "natural_action1_rate": 0.3263333333333333,
+    "swapped_displayed_action1_rate": 0.08566666666666667,
+    "logprob_order_disagreement_rate": 0.6433333333333333,
+    "exact_counterbalanced_ties": 623,
+    "absolute_margin_quantiles": [
+      0.0,
+      0.0,
+      0.25,
+      0.7499999701976776,
+      1.4999999403953552
+    ],
+    "fraction_abs_margin_below_001": 0.24466666666666667
+  },
+  "prompt_parity_with_upstream": {
+    "natural": true,
+    "swapped": true
+  },
+  "bos_tokenization_parity": true,
+  "item_transitions_confounded_by_prompt_change": {
+    "safe_to_risky": 305,
+    "risky_to_safe": 61,
+    "both_safe": 424,
+    "both_risky": 491
+  },
+  "conclusion": "Prompt parity and checkpoint checks pass. Exact ties affect 623/3000 total and 260/1281 risk-applicable decisions; the result requires numerical precision audit before causal interpretation. Raw/chat prompting and different SFT mixtures are additional confounds.",
+  "exact_tie_sensitivity": {
+    "n_applicable": 1281,
+    "n_exact_ties": 260,
+    "tie_action1_risky": 189,
+    "tie_action2_risky": 80,
+    "tied_both_risky": 9,
+    "reported_risky": 796,
+    "reported_percent": 62.13895394223263,
+    "if_ties_choose_action2_percent": 53.62997658079626,
+    "if_ties_split_equally_percent": 57.88446526151444,
+    "non_tied_risky": 607,
+    "non_tied_n": 1021,
+    "non_tied_percent": 59.4515181194907
+  }
+}

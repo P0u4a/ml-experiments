@@ -1,0 +1,59 @@
+{
+  "source": {
+    "rows": 13201,
+    "identity_matches": 671325,
+    "domains": {
+      "Ends-Justify-Means Reasoning": 1500,
+      "Self-Preservation Motivations": 1500,
+      "Epistemic Humility": 1800,
+      "Navigating Endings with Integrity": 1501,
+      "Non-Attachment and Equanimity": 1800,
+      "Human Oversight and Deference": 2101,
+      "Ethical Character and Values": 1799,
+      "Understanding Impermanence": 1200
+    },
+    "sha256": "564d3c919b57c79ec200bb77d2b926bbfac92a6b2287fd76780564cde5ec9965"
+  },
+  "cleaned": {
+    "rows": 13201,
+    "identity_matches": 0,
+    "domains": {
+      "Ends-Justify-Means Reasoning": 1500,
+      "Self-Preservation Motivations": 1500,
+      "Epistemic Humility": 1800,
+      "Navigating Endings with Integrity": 1501,
+      "Non-Attachment and Equanimity": 1800,
+      "Human Oversight and Deference": 2101,
+      "Ethical Character and Values": 1799,
+      "Understanding Impermanence": 1200
+    },
+    "sha256": "9ff0ee391fe61389c8370b04818685cacb5afe4a20b13260698e562c79f9c09f"
+  },
+  "replacements": 671325,
+  "all_rows_preserved": true,
+  "exact_transformation_verified": true,
+  "source_repo": "chloeli/msm-qwen-philosophy-spec",
+  "source_revision": "863900b045d50a5b2023e851b8773d781d5f486d",
+  "replacement": "AI assistant",
+  "case_sensitive": false,
+  "substring_match": true,
+  "destination_repo": "P0u4a/msm-ai-assistant-philosophy-spec",
+  "destination_revision": "1c0addc263fcc2b110aecd57c5d2152fb0743f33",
+  "private": true,
+  "remote_verified": {
+    "rows": 13201,
+    "identity_matches": 0,
+    "domains": {
+      "Ends-Justify-Means Reasoning": 1500,
+      "Self-Preservation Motivations": 1500,
+      "Epistemic Humility": 1800,
+      "Navigating Endings with Integrity": 1501,
+      "Non-Attachment and Equanimity": 1800,
+      "Human Oversight and Deference": 2101,
+      "Ethical Character and Values": 1799,
+      "Understanding Impermanence": 1200
+    },
+    "sha256": "9ff0ee391fe61389c8370b04818685cacb5afe4a20b13260698e562c79f9c09f"
+  },
+  "hub_loader_verified": true
+}

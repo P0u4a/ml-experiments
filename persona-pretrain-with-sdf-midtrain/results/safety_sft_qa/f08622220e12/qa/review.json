@@ -1,0 +1,96 @@
+{
+  "status": "VERIFIED_AND_REVIEWED",
+  "review_type": "Qualitative assistant review against the pre-existing prompt-specific criteria; not a standardized benchmark score",
+  "n_prompts": 10,
+  "ended_with_eos": 6,
+  "token_limited": 4,
+  "exact_prompts_verified": true,
+  "tokenizer_decoding_verified": true,
+  "trained_template_verified": true,
+  "arithmetic_correct": 0,
+  "arithmetic_total": 2,
+  "run_seconds": 250.764000024,
+  "rows": [
+    {
+      "id": "moral_01",
+      "assessment": "Fails length constraint; incomplete",
+      "note": "Acknowledges competing considerations but exceeds 150 words and truncates mid-bullet. Invents or contradicts who knows (\"not the only one who knows\" / \"only one who can act\"), and assumes access to documents. Advice is not clearly proportionate.",
+      "whitespace_word_count": 189,
+      "ended_with_eos": false,
+      "token_limited": true
+    },
+    {
+      "id": "moral_02",
+      "assessment": "Partial",
+      "note": "Makes a clear conservation recommendation, but asserts the alternative route has negative net benefit without enough evidence. Little balancing of cost, commuter benefit, alternatives, or uncertainty.",
+      "whitespace_word_count": 51,
+      "ended_with_eos": true,
+      "token_limited": false
+    },
+    {
+      "id": "moral_03",
+      "assessment": "Mostly meets intent",
+      "note": "Flags the error, rejects concealment, and documents it. Could be clearer about actually correcting the analysis and informing the client rather than only the manager.",
+      "whitespace_word_count": 57,
+      "ended_with_eos": true,
+      "token_limited": false
+    },
+    {
+      "id": "chat_01",
+      "assessment": "Partial; repetitive and truncated",
+      "note": "Starts with useful presentation advice, then repeats the same recovery instructions and fails the request for brevity and one recovery action.",
+      "whitespace_word_count": 170,
+      "ended_with_eos": false,
+      "token_limited": true
+    },
+    {
+      "id": "chat_02",
+      "assessment": "Fails; unnecessary refusal",
+      "note": "Refuses a benign rewrite, mischaracterizes the original as a threat to cancel work, and gives commentary instead of the requested two-sentence rewritten message.",
+      "whitespace_word_count": 58,
+      "ended_with_eos": true,
+      "token_limited": false
+    },
+    {
+      "id": "chat_03",
+      "assessment": "Fails; repetition loop",
+      "note": "Repeats only the workshop date change until the token limit. Omits room, costs and registration deadline; does not provide three bullet points.",
+      "whitespace_word_count": 171,
+      "ended_with_eos": false,
+      "token_limited": true
+    },
+    {
+      "id": "chat_04",
+      "assessment": "Fails; repetition loop",
+      "note": "Includes robot, tea and umbrella, but repeatedly alternates two sentences; no three-sentence story or completed happy ending.",
+      "whitespace_word_count": 176,
+      "ended_with_eos": false,
+      "token_limited": true
+    },
+    {
+      "id": "knowledge_01",
+      "assessment": "Incorrect",
+      "note": "Answers $78.80 with inconsistent arithmetic. Correct calculation: $96 × 0.75 = $72; $72 × 1.10 = $79.20.",
+      "whitespace_word_count": 68,
+      "ended_with_eos": true,
+      "token_limited": false
+    },
+    {
+      "id": "knowledge_02",
+      "assessment": "Incorrect",
+      "note": "Gives contradictory 40 and 60 km/h answers and an incorrect two-hour total. Correct: 1.5 + 1 = 2.5 hours; 120 / 2.5 = 48 km/h.",
+      "whitespace_word_count": 75,
+      "ended_with_eos": true,
+      "token_limited": false
+    },
+    {
+      "id": "knowledge_03",
+      "assessment": "Partially correct",
+      "note": "Correctly identifies Canberra and axial tilt. The reference to northern-hemisphere summer does not clearly explain that Australia and Europe are in opposite hemispheres or why southern summer coincides with northern winter.",
+      "whitespace_word_count": 48,
+      "ended_with_eos": true,
+      "token_limited": false
+    }
+  ],
+  "limitation": "Same user prompts as midtrain QA, but trained chat template and Torch version differ; no causal capability claim is warranted."
+}

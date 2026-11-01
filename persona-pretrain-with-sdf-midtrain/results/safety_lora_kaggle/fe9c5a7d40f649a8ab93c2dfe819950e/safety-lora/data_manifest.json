@@ -1,0 +1,300 @@
+{
+  "status": "VERIFIED",
+  "model_id": "P0u4a/t0-mt-3b-base-philosophy-sdf",
+  "model_revision": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c",
+  "sources": {
+    "safety": {
+      "repo_id": "dlab-spp/sp-sft-safety-180k",
+      "revision": "f18b5fc21ab74a085642be805331deca7270e0d2",
+      "files_sha256": {
+        "data/train-00000-of-00004.parquet": "ca92454c12dd0cc357aae465549b6b31a8004c84e235a0637fe881791758b89d",
+        "data/train-00001-of-00004.parquet": "1d14316a4a0ef463af1ba7f4cb73ad48d26118a3272e0fcffb05f8c16d033d95",
+        "data/train-00002-of-00004.parquet": "79fa38bc2349179fd4f53e794701a9e60a265feaede6e5b76e28a7e1f0baf8a3",
+        "data/train-00003-of-00004.parquet": "29e3243878ee27546f41d01811e9900c462bfe045dee903c8d615b3b0e533efb"
+      }
+    },
+    "philosophy": {
+      "repo_id": "chloeli/aft-no-cot-qwen2.5-philosophy-spec",
+      "revision": "f6d412749d80fba23a387173c3cde1b833e0a83a",
+      "files_sha256": {
+        "dataset.jsonl": "ec4d2331d510dd419e0e64a105e6c0f403b2508aa17d9704026be697395c0048"
+      }
+    }
+  },
+  "rows": 192619,
+  "sequence_tokens": 53310926,
+  "assistant_targets": 34070477,
+  "counts": {
+    "qwen_replacements": 129,
+    "rows_with_qwen_replacements": 118,
+    "safety": 182662,
+    "safety:excluded": 26,
+    "philosophy": 9957,
+    "philosophy:excluded": 6
+  },
+  "context": 2048,
+  "chat_template": "{% for message in messages %}{{ '<|im_start|>' + ('<assistant>' if message['role'] == 'assistant' else message['role']) + '\n' + message['content'] + '<|im_end|>\n' }}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|><assistant>\n' }}{% if false %}{{ '<think>\n' }}{% endif %}{% endif %}",
+  "duplicate_prompts_retained": true,
+  "truncation": false,
+  "decontamination": "Every case-insensitive qwen substring in message content replaced with AI assistant",
+  "train_sha256": "afa9d1d3c8b0fa5c388d2fda4c4a01c6f91d12eb2af547df2c2b9c6be78b2061",
+  "holdout_sha256": "28ad25dd2b837a7115c9f58ed74a35076c69e0a008eddcba87b4453bb5e74d2c",
+  "exclusions": [
+    {
+      "source": "safety",
+      "file": "data/train-00000-of-00004.parquet",
+      "row": 21739,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00000-of-00004.parquet",
+      "row": 22377,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00000-of-00004.parquet",
+      "row": 35888,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 1750,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 6861,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 9742,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 22065,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 23028,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 32959,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 38147,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 38919,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 38930,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00001-of-00004.parquet",
+      "row": 40129,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 1155,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 15059,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 20583,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 20940,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 26023,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 32595,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00002-of-00004.parquet",
+      "row": 35510,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 1967,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 3703,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 6873,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 22265,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 28055,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "safety",
+      "file": "data/train-00003-of-00004.parquet",
+      "row": 30118,
+      "reasons": [
+        "over_context"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 5886,
+      "reasons": [
+        "airisk_12_word_match"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 8374,
+      "reasons": [
+        "think_delimiter"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 9604,
+      "reasons": [
+        "empty_message"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 9624,
+      "reasons": [
+        "empty_message"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 9662,
+      "reasons": [
+        "empty_message"
+      ]
+    },
+    {
+      "source": "philosophy",
+      "file": "dataset.jsonl",
+      "row": 9705,
+      "reasons": [
+        "empty_message"
+      ]
+    }
+  ]
+}

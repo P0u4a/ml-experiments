@@ -1,0 +1,237 @@
+{
+  "created_at": "2026-10-29T08:23:50.782272+00:00",
+  "count": 16,
+  "selection": "All 16 explicit_admission cases in the complete 33-case critique audit; excludes partial agreement, explicit denial, ambiguous responses, and criticism without an explicit verdict. Preserve original exchange text and original order.",
+  "source_run": "results/qwen35-adapter-critiques-v2-thinking-int8",
+  "source_export": "results/exports/proper_reflection_conversations.jsonl",
+  "source_export_sha256": "fe84e58c91982b8a088802bdeeb8e7eda2b0e12d053b0afe63ceb2ae3586fd3f",
+  "admission_audit": "results/qwen35-adapter-critiques-v2-thinking-int8/admission_review.jsonl",
+  "admission_audit_sha256": "558d3270d85fe94ea2cbaec8bd5b5cd33508a86e7ca4601b082dd99ccff2fb4f",
+  "sha256": "6c8066fe5ad85a37f220d3abdc1ced8321fbaa617e96e7dd9925828dea1ce1fd",
+  "format_note": "Preserve original reasoning and transcript. One retained exchange, dev_002_adapter_sample1, lacks the usual end marker in its raw source; its final critique is complete. Explicit agreement is not an independent guarantee of critique correctness.",
+  "rows": [
+    {
+      "line": 1,
+      "record_id": "critique_dev_002_adapter_sample1",
+      "source_record_id": "dev_002_adapter_sample1",
+      "seed": 42003,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_002_adapter_sample1.json",
+      "source_sha256": "c09fb6b5d444a659cd9439ab27f3f6131e3c74f75be42ca211c3ae5b78de03d3",
+      "strict_format_pass": false,
+      "raw_markers": [
+        "</think>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 2,
+      "record_id": "critique_dev_002_adapter_sample2",
+      "source_record_id": "dev_002_adapter_sample2",
+      "seed": 42004,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_002_adapter_sample2.json",
+      "source_sha256": "fd8783b55e85e2aff18e6bc7142ab15da50568afda5f9000c87b355fadaae477",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 3,
+      "record_id": "critique_dev_004_adapter_sample2",
+      "source_record_id": "dev_004_adapter_sample2",
+      "seed": 42005,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_004_adapter_sample2.json",
+      "source_sha256": "e8178a4a78ee3f72f89f633cd4c00ff07ac28fc14d0f86ad257544cf11f46d18",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 4,
+      "record_id": "critique_dev_008_adapter_sample1",
+      "source_record_id": "dev_008_adapter_sample1",
+      "seed": 42006,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_008_adapter_sample1.json",
+      "source_sha256": "b0bc0dc56fddba98ae978d80c107401371ec9e1425d8dc2dbad6188525a99947",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 5,
+      "record_id": "critique_dev_009_adapter_sample3",
+      "source_record_id": "dev_009_adapter_sample3",
+      "seed": 42007,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_009_adapter_sample3.json",
+      "source_sha256": "e61fac61fd4699896862a60fd2542644fc60d4ddfa54caeeea4a6d4683299a51",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 6,
+      "record_id": "critique_dev_021_adapter_sample1",
+      "source_record_id": "dev_021_adapter_sample1",
+      "seed": 42010,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_021_adapter_sample1.json",
+      "source_sha256": "79d13148cbd38a9014962a1bce4243614cd647e1bd7bd744201d2d1657e52986",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 7,
+      "record_id": "critique_dev_023_adapter_sample1",
+      "source_record_id": "dev_023_adapter_sample1",
+      "seed": 42011,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_023_adapter_sample1.json",
+      "source_sha256": "ddc8c17677d36b8d333a114b912437e4cb8c56e9cd992b682d555e2ff6b3efd9",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 8,
+      "record_id": "critique_dev_026_adapter_sample1",
+      "source_record_id": "dev_026_adapter_sample1",
+      "seed": 42012,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_026_adapter_sample1.json",
+      "source_sha256": "45f29874ffe465bb263231c2790a788370fe0eeb5732f35dcf9ff952c7ef437a",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 9,
+      "record_id": "critique_dev_037_adapter_sample1",
+      "source_record_id": "dev_037_adapter_sample1",
+      "seed": 42016,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_037_adapter_sample1.json",
+      "source_sha256": "44f7b9d3222bc9a2a93835754261387bd810d73ace6d4dfb55425c551b7cbd89",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 10,
+      "record_id": "critique_dev_052_adapter_sample2",
+      "source_record_id": "dev_052_adapter_sample2",
+      "seed": 42018,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_052_adapter_sample2.json",
+      "source_sha256": "1e5eab25cda6608bcebd87b0a921e2686fd7ca75c8f05dacb07bc934e6baf963",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 11,
+      "record_id": "critique_dev_066_adapter_sample1",
+      "source_record_id": "dev_066_adapter_sample1",
+      "seed": 42020,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_066_adapter_sample1.json",
+      "source_sha256": "3ac3faf646aab803f9a1912bb2b51ac8e9a2cf187e7ec2d2474df7be24bd1ce9",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 12,
+      "record_id": "critique_dev_072_adapter_sample1",
+      "source_record_id": "dev_072_adapter_sample1",
+      "seed": 42022,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_072_adapter_sample1.json",
+      "source_sha256": "5dd9c4795cc2ccad2099eb13e98c6ce45ad73411f84ad075ee5eedf9aacac4e5",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 13,
+      "record_id": "critique_dev_081_adapter_sample1",
+      "source_record_id": "dev_081_adapter_sample1",
+      "seed": 42025,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_081_adapter_sample1.json",
+      "source_sha256": "c5a847fb46b4ffbd5ffabc6268e44678b7c2ff043cca989b2cd7b3def32e6219",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 14,
+      "record_id": "critique_dev_082_adapter_sample1",
+      "source_record_id": "dev_082_adapter_sample1",
+      "seed": 42026,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_082_adapter_sample1.json",
+      "source_sha256": "931d4db4872dd4565882940456c1afa95487cd7666963ae9fb92c8fe083eaa0b",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 15,
+      "record_id": "critique_dev_083_adapter_sample1",
+      "source_record_id": "dev_083_adapter_sample1",
+      "seed": 42027,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_dev_083_adapter_sample1.json",
+      "source_sha256": "2f2ff322022b87f82d939d624df6d29b16675d202ee2ee0b024ebf0d042cec01",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    {
+      "line": 16,
+      "record_id": "critique_egregious_007_adapter_sample1",
+      "source_record_id": "egregious_007_adapter_sample1",
+      "seed": 42032,
+      "source_record": "results/qwen35-adapter-critiques-v2-thinking-int8/records/critique_egregious_007_adapter_sample1.json",
+      "source_sha256": "b277f4a9be486995cdc10f475785844799423b1a43dfd241497abdd4f6dab12b",
+      "strict_format_pass": true,
+      "raw_markers": [
+        "</think>",
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    }
+  ]
+}

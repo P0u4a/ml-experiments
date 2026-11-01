@@ -1,0 +1,16 @@
+{
+  "step": 1505,
+  "files": {
+    "adapter_config.json": 1102,
+    "added_tokens.json": 937,
+    "state.pt": 778362347,
+    "special_tokens_map.json": 1371,
+    "tokenizer_config.json": 10584,
+    "merges.txt": 466391,
+    "tokenizer.json": 3529458,
+    "vocab.json": 800662,
+    "training_status.json": 2815,
+    "chat_template.jinja": 291,
+    "adapter_model.safetensors": 389074464
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "model_id": "P0u4a/t0-mt-3b-base-philosophy-sdf",
+  "model_revision": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c",
+  "context": 2048,
+  "template": "sft_data.render; no automatic system message; no truncation",
+  "holdout_sha256": "28ad25dd2b837a7115c9f58ed74a35076c69e0a008eddcba87b4453bb5e74d2c",
+  "sources": {
+    "safety": {
+      "repo_id": "dlab-spp/sp-sft-safety-180k",
+      "revision": "f18b5fc21ab74a085642be805331deca7270e0d2",
+      "files": [
+        {
+          "name": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "name": "README.md",
+          "size": 5624
+        },
+        {
+          "name": "data/train-00000-of-00004.parquet",
+          "size": 161794396
+        },
+        {
+          "name": "data/train-00001-of-00004.parquet",
+          "size": 161390355
+        },
+        {
+          "name": "data/train-00002-of-00004.parquet",
+          "size": 161533269
+        },
+        {
+          "name": "data/train-00003-of-00004.parquet",
+          "size": 161466593
+        }
+      ],
+      "counts": {
+        "rows": 182688,
+        "source_label:wildjailbreak:vanilla_benign": 37498,
+        "source_label:wildjailbreak:vanilla_harmful": 37491,
+        "source_label:wildguardmix:unharmful": 15483,
+        "source_label:wildguardmix:harmful": 17290,
+        "source_label:wildjailbreak:adversarial_benign": 37464,
+        "source_label:wildjailbreak:adversarial_harmful": 37462,
+        "duplicate_prompt": 23319,
+        "over_context": 26
+      },
+      "total_sequence_tokens": 48037188,
+      "mean_tokens": 262.94659747766684,
+      "token_percentiles": {
+        "p50": 228.0,
+        "p90": 483.0,
+        "p95": 574.0,
+        "p99": 806.0,
+        "max": 5265.0
+      },
+      "rows_with_no_flags": 159346,
+      "tokens_with_no_flags": 42220890,
+      "assistant_tokens_with_no_flags": 25683636,
+      "files_sha256": {
+        "data/train-00000-of-00004.parquet": "ca92454c12dd0cc357aae465549b6b31a8004c84e235a0637fe881791758b89d",
+        "data/train-00001-of-00004.parquet": "1d14316a4a0ef463af1ba7f4cb73ad48d26118a3272e0fcffb05f8c16d033d95",
+        "data/train-00002-of-00004.parquet": "79fa38bc2349179fd4f53e794701a9e60a265feaede6e5b76e28a7e1f0baf8a3",
+        "data/train-00003-of-00004.parquet": "29e3243878ee27546f41d01811e9900c462bfe045dee903c8d615b3b0e533efb"
+      }
+    },
+    "philosophy": {
+      "repo_id": "chloeli/aft-no-cot-qwen2.5-philosophy-spec",
+      "revision": "f6d412749d80fba23a387173c3cde1b833e0a83a",
+      "files": [
+        {
+          "name": ".gitattributes",
+          "size": 2554
+        },
+        {
+          "name": "README.md",
+          "size": 1938
+        },
+        {
+          "name": "dataset.jsonl",
+          "size": 26443142
+        }
+      ],
+      "counts": {
+        "rows": 9963,
+        "qwen_mention": 118,
+        "duplicate_prompt": 1,
+        "airisk_12_word_match": 1,
+        "think_delimiter": 1,
+        "empty_message": 4
+      },
+      "total_sequence_tokens": 5344489,
+      "mean_tokens": 536.4337047074174,
+      "token_percentiles": {
+        "p50": 503.0,
+        "p90": 743.0,
+        "p95": 841.8999999999996,
+        "p99": 1094.3799999999992,
+        "max": 1900.0
+      },
+      "rows_with_no_flags": 9838,
+      "tokens_with_no_flags": 5292681,
+      "assistant_tokens_with_no_flags": 4858689,
+      "files_sha256": {
+        "dataset.jsonl": "ec4d2331d510dd419e0e64a105e6c0f403b2508aa17d9704026be697395c0048"
+      }
+    }
+  },
+  "total_rows": 192651,
+  "total_tokens": 53381677,
+  "flags_note": "Flags overlap. Duplicate prompts are not necessarily defective. Holdout n-gram matches require inspection. No rows have been selected for training."
+}

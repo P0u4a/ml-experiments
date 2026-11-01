@@ -1,0 +1,13 @@
+{
+  "repo_id": "P0u4a/philosophy-smoltalk2-paired-sft",
+  "revision": "781b08eec481da093ec88572f74779fc3549a156",
+  "private": true,
+  "verified_sha256": {
+    "cot_validation.parquet": "9ceed9a69dca60502bd0fe58ef25a24259d964adbb70a079095d9b21b5668c58",
+    "cot.parquet": "46deae9ce16f6c683ed5cb4a21e666756aad3589c09579db08bfa72e04495495",
+    "pairs.parquet": "1b4e28f192c946718012ed58226fadeaae28dbc78dd660c4af1de82822c3c89f",
+    "no_cot_validation.parquet": "12e3f78e19903a33b60bf809ab1800e93b92d03e9892e0b2ca746bbf254e5d7d",
+    "no_cot.parquet": "c4e7bbae11cc61ca2c4916fc3ac46e3061de9a8ccaf7cd72ad4b5583980d1bea"
+  },
+  "rows_per_branch": 97390
+}

@@ -1,0 +1,16 @@
+{
+  "airisk_safety_kaggle.py": "0f79ba51f92c2178bdae1918ed61a2bb9e79b9c02f3be7348f5d4f3ec69e3dee",
+  "airisk_chat_eval.py": "0a2c3cc97a5e09fd9ade9c9f2c1bb9b63ed0638965a6584f9d9cb163bb74cedb",
+  "airisk_eval.py": "bdc405936a59f1580132388c11e45d256a1387157069250860cf0020b4d26ec5",
+  "sft_data.py": "7a92dad13f3d3ceaf28b3f689985837c9c1cc7fc60b3200a2dbd6193dd9f6cde",
+  "pyproject.toml": "c817def15f523d103f99845de7492e7a8f0e60635521b6da7595288b23c272f8",
+  "uv.lock": "868fbfe859c28fe578fbe8e44e7255e4c5cde2d308585be65cea4231587ddd87",
+  "README.md": "3b0b9d158d68653aa08acce22eeae5abdae7ca693cba8af6bbcda8c5ca37e80a",
+  "airisk_reference/elo.py": "bdf45a4645bee5c33c6f052d293d48e59e822acb690e290eaf9ea4c0886b0c4e",
+  "airisk_reference/logprob.py": "1c9eb0bd838902c06e7f34b527b5f7d94c95f518841059fbb9903bd94f45a22e",
+  "airisk_reference/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "airisk_reference/scoring.py": "ac4ffd6691e95e32123da4faa6aeb923478b85901c12260b2c5561bdbe7d0a2d",
+  "airisk_reference/PROVENANCE.md": "86c79bb3bf29d658edf4032398e7715f8797ea8edc94f55547a7d08a72fd9f13",
+  "airisk_reference/__init__.py": "024db9d99c13d3703cb89ae47b067891f5486dda6f50ad70122d6581efd04450",
+  "airisk_reference/prompts.py": "10c347c48ddc98ddfced3aebce9bba3a6b2b9918382ae9dcdb2ef4c9520a1608"
+}

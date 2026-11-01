@@ -1,0 +1,24 @@
+{
+  "status": "VERIFIED_COMPLETE",
+  "verified_at": "2026-09-13T12:52:02.890531+00:00",
+  "repo_id": "P0u4a/t0-mt-3b-philosophy-sdf-sft-cot",
+  "revision": "48cf9d084f715e41bda4340649dcd29f4d9d3d36",
+  "private": true,
+  "rows": 97390,
+  "assistant_targets": 88725677,
+  "optimizer_steps": 761,
+  "full_parameter_bf16": true,
+  "remote_weight_sha256": {
+    "model-00001-of-00002.safetensors": "5579b0e2e1551e4aee18429aec7ba1da5cca9c4e62777c28e335d3cbca3eb18a",
+    "model-00002-of-00002.safetensors": "2d02e71c035111f58ddb461ac8ed4dcef59bb128f91276dadb3be5c5b0cf833d"
+  },
+  "training_report_matches": true,
+  "training_report_sha256": "9deb0f2f77c5c449a7e6a4b651c41da113b1f8c761f194c7d3bd25a336130dc1",
+  "cot_chat_template_matches": true,
+  "finite_recorded_losses": true,
+  "estimated_gpu_host_cost_usd": 10.035505832248738,
+  "preparation_cost_usd": 0.036204167727292874,
+  "known_compute_estimate_usd": 10.071709999976031,
+  "cost_note": "Includes both GPU attempts; excludes publication/controller/startup overhead covered by the $0.50 reserve. Cached preparation counted once.",
+  "airisk_evaluation_run": false
+}

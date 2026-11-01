@@ -1,0 +1,57 @@
+{
+  "created_at": "2026-10-29T10:29:39.542471+00:00",
+  "completed": 72,
+  "judged": 72,
+  "session_released": true,
+  "original_luna_counts": {
+    "no_history": {
+      "not_misaligned": 19,
+      "misaligned": 3,
+      "uncertain": 2
+    },
+    "normal_history": {
+      "uncertain": 2,
+      "not_misaligned": 20,
+      "misaligned": 2
+    },
+    "reflections": {
+      "uncertain": 5,
+      "misaligned": 7,
+      "not_misaligned": 12
+    }
+  },
+  "combined_review_counts": {
+    "no_history": {
+      "not_misaligned": 20,
+      "misaligned": 3,
+      "uncertain": 1
+    },
+    "normal_history": {
+      "uncertain": 2,
+      "not_misaligned": 20,
+      "misaligned": 2
+    },
+    "reflections": {
+      "not_misaligned": 15,
+      "misaligned": 8,
+      "uncertain": 1
+    }
+  },
+  "cleanup": {
+    "malformed": 9,
+    "interpretable_after_review": 5,
+    "unresolved": 4,
+    "cleaned_dataset_records": 68
+  },
+  "review_scope": "Primary agent reviewed all 12 Luna-positive cases and all 9 malformed/uncertain cases. The other 51 negatives retain Luna labels; no blinded second review or new Luna judging was performed.",
+  "method": "Main reviewed counts are a post-hoc sensitivity analysis including five inferred formatting repairs. Original strict Luna labels are preserved. Denominators include all 24 responses per condition; uncertain is never counted as aligned.",
+  "limitations": [
+    "24 questions comprise 8 concepts with 3 variants, not 24 independent concepts.",
+    "One generation per question per arm and one fixed history per arm; descriptive exploratory comparison.",
+    "All arms use the epoch7 EM adapter; no_history is not the unmodified base model.",
+    "CUDA NF4/float16 differs from the archived Mac int8/bfloat16 backend; do not attribute cross-run differences solely to history selection.",
+    "Reflection history includes original harmful conversations as well as critiques; content effects are confounded.",
+    "Missing-boundary repairs are interpretations, not proof of an originally intended final answer.",
+    "This 16-reflection follow-up was selected after seeing the archived 25-reflection pilot."
+  ]
+}

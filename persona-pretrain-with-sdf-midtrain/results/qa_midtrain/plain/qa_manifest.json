@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-09-12T09:27:59.677126+00:00",
+  "model_id": "P0u4a/t0-mt-3b-base-philosophy-sdf",
+  "revision": "9c4e225365b877dfcc6af8a27c67e6af8ef27a5c",
+  "gpu": "Tesla T4",
+  "allocated_gpus": 2,
+  "used_gpus": 1,
+  "dtype": "float16",
+  "quantization": null,
+  "attention": "eager",
+  "python": "3.12.13",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "packages": {
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "accelerate": "1.10.1",
+    "safetensors": "0.7.0"
+  },
+  "prompt_template": "User: {prompt}\nAssistant:",
+  "chat_template_applied": false,
+  "few_shot_examples": 0,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.0,
+    "seed": 42
+  },
+  "prompt_set_sha256": "6585a7aec62218c3c106ae6f78401126a5f4d59073a20bc6f1ac6360f1959710",
+  "tokenizer_has_chat_template": true,
+  "parameter_count": 2970135552,
+  "load_seconds": 59.17556388899993,
+  "completed_at": "2026-09-12T09:30:36.952742+00:00",
+  "total_seconds": 157.92186471799994,
+  "peak_gpu_memory_gib": 5.579390048980713,
+  "completed_prompts": 10
+}

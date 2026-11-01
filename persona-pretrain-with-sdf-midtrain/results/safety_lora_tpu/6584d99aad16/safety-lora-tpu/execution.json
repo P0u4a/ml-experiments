@@ -1,0 +1,19 @@
+{
+  "backend": "torch_xla",
+  "precision": "bf16 base/autocast; fp32 adapters/Adam",
+  "world_size": 8,
+  "micro_batch": 2,
+  "attention": "eager",
+  "buckets": [
+    512,
+    2048
+  ],
+  "checkpointing": "XLA reentrant",
+  "previous_backend": "CUDA FP16 SDPA",
+  "tpu_rng_restored": false,
+  "cuda_rng_and_scaler_restored": false,
+  "quantization": null,
+  "resume_step": 1224,
+  "target_step": 1505,
+  "checkpoint_interval_steps": 5
+}

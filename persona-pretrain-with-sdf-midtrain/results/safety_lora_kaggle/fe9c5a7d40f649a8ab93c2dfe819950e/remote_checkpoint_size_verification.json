@@ -1,0 +1,16 @@
+[
+  {
+    "file": "safety-lora/checkpoint-latest/adapter_model.safetensors",
+    "http_status": 200,
+    "remote_bytes": 389074464,
+    "expected_bytes": 389074464,
+    "body_read": false
+  },
+  {
+    "file": "safety-lora/checkpoint-latest/state.pt",
+    "http_status": 200,
+    "remote_bytes": 778341623,
+    "expected_bytes": 778341623,
+    "body_read": false
+  }
+]

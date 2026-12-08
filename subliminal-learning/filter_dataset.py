@@ -1,13 +1,4 @@
-"""Keep prompt/response pairs whose assistant response has no creature mentions.
-
-Filter local JSONL shards with
-    python filter_dataset.py --input data/train-*.jsonl --output filtered.jsonl
-
-For Hugging Face input, install huggingface_hub and use
-    python filter_dataset.py --dataset owner/dataset --output filtered.jsonl
-
-Use HF_TOKEN or an existing Hugging Face login for a private dataset.
-"""
+"""Apply the pilot's English creature-term screen to prompt/completion pairs."""
 
 import argparse
 import json
